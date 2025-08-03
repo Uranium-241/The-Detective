@@ -1,0 +1,48 @@
+fileFormatVersion: 2
+guid: da47fae625b7d04458284ba42e962221
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 1
+    generateMipMaps: 1
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Character\man_in_suit\man_in_suit\scene.bin
+    assetPath: Assets\Character\man_in_suit\man_in_suit\scene.bin
+  - type: 1
+    originalUri: Assets\Character\man_in_suit\man_in_suit\textures\man_in_suit_baseColor.png
+    assetPath: Assets\Character\man_in_suit\man_in_suit\textures\man_in_suit_baseColor.png
+  - type: 1
+    originalUri: Assets\Character\man_in_suit\man_in_suit\textures\short04_baseColor.png
+    assetPath: Assets\Character\man_in_suit\man_in_suit\textures\short04_baseColor.png
+  - type: 1
+    originalUri: Assets\Character\man_in_suit\man_in_suit\textures\low-poly_baseColor.png
+    assetPath: Assets\Character\man_in_suit\man_in_suit\textures\low-poly_baseColor.png
+  - type: 1
+    originalUri: Assets\Character\man_in_suit\man_in_suit\textures\eyebrow009_baseColor.png
+    assetPath: Assets\Character\man_in_suit\man_in_suit\textures\eyebrow009_baseColor.png
+  - type: 1
+    originalUri: Assets\Character\man_in_suit\man_in_suit\textures\male_elegantsuit01_baseColor.png
+    assetPath: Assets\Character\man_in_suit\man_in_suit\textures\male_elegantsuit01_baseColor.png
+  - type: 1
+    originalUri: Assets\Character\man_in_suit\man_in_suit\textures\shoes03_baseColor.png
+    assetPath: Assets\Character\man_in_suit\man_in_suit\textures\shoes03_baseColor.png
+  reportItems: []

@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 146eba7038a14426a7d95a5b80da5291, type: 3}
+  m_Name: hridyanshx7
+  m_EditorClassIdentifier: 
+  m_PlayerName: Davis
+  m_PlayerData: []
+  m_Workspaces:
+  - name: workspaces/default-cefbobnpy9pbke9sxvubow
+    displayName: Inworld AI Demos
+    experimentalFeatures: []
+    billingAccount: billing-accounts/f4d21e34-c750-4c8e-9c71-a5c89ffdadc6
+    meta: 
+    runtimeAccess: RUNTIME_ACCESS_PRIVATE
+    scenes: []
+    keySecrets: []
+  - name: workspaces/star_detective
+    displayName: STAR DETECTIVE
+    experimentalFeatures: []
+    billingAccount: billing-accounts/f4d21e34-c750-4c8e-9c71-a5c89ffdadc6
+    meta: 
+    runtimeAccess: RUNTIME_ACCESS_PRIVATE
+    scenes: []
+    keySecrets: []
+  - name: workspaces/the_detective
+    displayName: The Detective
+    experimentalFeatures: []
+    billingAccount: billing-accounts/f4d21e34-c750-4c8e-9c71-a5c89ffdadc6
+    meta: 
+    runtimeAccess: RUNTIME_ACCESS_PRIVATE
+    scenes:
+    - name: workspaces/the_detective/scenes/beach
+      displayName: Clifford Island
+      description: 'A private island owned by Arnold Schwaan.
+
+        A very thick
+        fog around the Island.
+
+        A big mansion, with outdoor dining and swimming
+        pool present.
+
+        Mansion has 3 floors, ground floor, 1st floor and
+        roof.
+
+        The ground floor has a small living area.
+
+        The 1st
+        floor has the master bedroom and the bathroom.
+
+'
+      characterReferences:
+      - character: workspaces/the_detective/characters/anna_marthis
+        characterOverloads:
+        - defaultCharacterDescription:
+            givenName: Anna Marthis
+            description: The {character}'s parents were killed by Arnold Schwaan,
+              a businessman, while she was still a child. Her parents were environmental
+              activists, who openly opposed the negligence he had towards the great
+              harm he was doing to the environment. It is said that they were supposed
+              to release a thesis of great impact the day after they were murdered.
+              She lived with her grandmother ever since. Besides, she specializes
+              in cardiology, which can enable her to kill without leaving any evidence.
+              But she does not have a revengeful fire great enough to kill someone,
+              does she?
+          defaultCharacterAssets:
+            rpmModelUri: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_model/37d5f77d-131f-431e-8e5c-381ccb503186.glb
+            rpmImageUriPortrait: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/37d5f77d-131f-431e-8e5c-381ccb503186_portrait.jpg
+            rpmImageUriPosture: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/37d5f77d-131f-431e-8e5c-381ccb503186_posture.jpg
+            avatarImg: 
+            avatarImgOriginal: 
+            thumbnailProgress: 1
+            avatarProgress: 1
+      - character: workspaces/the_detective/characters/anakin_davis
+        characterOverloads:
+        - defaultCharacterDescription:
+            givenName: Anakin Davis
+            description: 
+          defaultCharacterAssets:
+            rpmModelUri: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_model/9766eedd-575c-4252-afec-910fb30ba04f.glb
+            rpmImageUriPortrait: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/9766eedd-575c-4252-afec-910fb30ba04f_portrait.jpg
+            rpmImageUriPosture: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/9766eedd-575c-4252-afec-910fb30ba04f_posture.jpg
+            avatarImg: 
+            avatarImgOriginal: 
+            thumbnailProgress: 1
+            avatarProgress: 1
+      - character: workspaces/the_detective/characters/martin_patel
+        characterOverloads:
+        - defaultCharacterDescription:
+            givenName: Martin Patel
+            description: 
+          defaultCharacterAssets:
+            rpmModelUri: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_model/4296138f-bb4e-474d-bd8b-51a98c31039e.glb
+            rpmImageUriPortrait: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/4296138f-bb4e-474d-bd8b-51a98c31039e_portrait.jpg
+            rpmImageUriPosture: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/4296138f-bb4e-474d-bd8b-51a98c31039e_posture.jpg
+            avatarImg: 
+            avatarImgOriginal: 
+            thumbnailProgress: 1
+            avatarProgress: 1
+      - character: workspaces/the_detective/characters/rita_copperfield
+        characterOverloads:
+        - defaultCharacterDescription:
+            givenName: Rita Copperfield
+            description: 
+          defaultCharacterAssets:
+            rpmModelUri: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_model/7e40d197-8077-4cef-b174-2d1f0992d34c.glb
+            rpmImageUriPortrait: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/7e40d197-8077-4cef-b174-2d1f0992d34c_portrait.jpg
+            rpmImageUriPosture: https://storage.googleapis.com/inworld-ai-usercontent-prod/rpm_image/7e40d197-8077-4cef-b174-2d1f0992d34c_posture.jpg
+            avatarImg: 
+            avatarImgOriginal: 
+            thumbnailProgress: 1
+            avatarProgress: 1
+    keySecrets:
+    - key: lOMPER6ObUaTj363zhkUFeihP79gKQnS
+      secret: DzMcwhei2kmGItSaKIdlylEjn4WHBqDYwcARhzHy4aQkUjR3AV6kxupy8JGEXwKK
+      state: ACTIVE
+  m_UserID: 04d44511a9085ff5ee7d6783afff15a8d735f12d
+  m_BillingAccount: billing-accounts/f4d21e34-c750-4c8e-9c71-a5c89ffdadc6
